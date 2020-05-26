@@ -19,7 +19,7 @@ On Debian 10 ("Buster"), or Debian 10-based distros, this error may appear (afte
 collect2: error: ld returned 1 exit status`
 
 The file `librtlsdr.pc`has to be edited.
-That file is located in `/usr/lib/<cpu_type>/pkgconfig/` or '/usr/local/lib/pkgconfig/librtlsdr.pc' where cpu_type is `x86_64-linux-gnu` for x86-64 CPUs, `arm-linux-gnueabihf` for Raspberries and "Raspi compatibles" like for example Orange Pis.
+That file is located in `/usr/lib/<cpu_type>/pkgconfig/` or `/usr/local/lib/pkgconfig/librtlsdr.pc` where cpu_type is `x86_64-linux-gnu` for x86-64 CPUs, `arm-linux-gnueabihf` for Raspberries and "Raspi compatibles" like for example Orange Pis.
 
 Edit as follows:
 ```
