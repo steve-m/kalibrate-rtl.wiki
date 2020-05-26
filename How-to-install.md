@@ -22,7 +22,8 @@ The file `librtlsdr.pc`has to be edited.
 That file is located in `/usr/lib/<cpu_type>/pkgconfig/` where cpu_type is `x86_64-linux-gnu` for x86-64 CPUs, `arm-linux-gnueabihf` for Raspberries and "Raspi compatibles" like for example Orange Pis.
 
 Edit as follows:
-```prefix=/usr
+```
+prefix=/usr
 exec_prefix=${prefix}
 libdir=${exec_prefix}/lib
 includedir=${prefix}/include
